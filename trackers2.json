@@ -158,7 +158,7 @@
       "type": "General",
       "url": "https://amigos-share.club/",
       "language": "pt-BR",
-      "apiSupport": "Search, tv, movie, book"
+      "apiSupport": "Search, tv, movie"
     },
     {
       "name": "AnimeTorrents.ro",
@@ -439,14 +439,6 @@
       "url": "https://byr.pt/",
       "language": "zh-CN",
       "apiSupport": "Search, tv, movie, music"
-    },
-    {
-      "name": "BytePeer",
-      "description": "BytePeer is a Private Torrent Tracker for MOVIES / TV / GENERAL",
-      "type": "General",
-      "url": "https://bytepeer.net/",
-      "language": "en-US",
-      "apiSupport": "Search"
     },
     {
       "name": "Caishen (财神)",
@@ -2959,6 +2951,14 @@
       "url": "https://naturept.top/",
       "language": "zh-CN",
       "apiSupport": "Search, tv"
+    },
+    {
+      "name": "ZXX CLUB",
+      "description": "ZXX CLUB is a FRENCH Private Torrent Tracker for MOVIES / TV / GENERAL",
+      "type": "General",
+      "url": "https://zxxclub.com/",
+      "language": "fr-FR",
+      "apiSupport": "Search, tv, movie"
     }
   ]
 }
