@@ -1785,14 +1785,6 @@
       "apiSupport": "Search, tv, movie, music, book"
     },
     {
-      "name": "Periodical",
-      "description": "Periodical (PER) is a Private Torrent Tracker for MAGAZINES",
-      "type": "eBooks",
-      "url": "https://periodical.me/",
-      "language": "en-US",
-      "apiSupport": "Search, book"
-    },
-    {
       "name": "PhoenixPT (凤凰PT)",
       "description": "PhoenixPT (凤凰PT) is a CHINESE Private Torrent Tracker for MOVIES / TV / GENERAL",
       "type": "General",
@@ -1935,6 +1927,14 @@
       "url": "https://ptlgs.org/",
       "language": "zh-CN",
       "apiSupport": "Search, tv, movie"
+    },
+    {
+      "name": "PTSBAO (API)",
+      "description": "PTSBAO (烧包) is a CHINESE Private Torrent Tracker for HD MOVIES / TV",
+      "type": "General",
+      "url": "https://ptsbao.club/",
+      "language": "zh-CN",
+      "apiSupport": "Search, tv, movie, music"
     },
     {
       "name": "PTSBAO (烧包)",
@@ -2329,6 +2329,14 @@
       "apiSupport": "Search, tv, movie, music"
     },
     {
+      "name": "SportsHD (API)",
+      "description": " SportsHD is a Private Torrent Tracker for SPORTS",
+      "type": "TV",
+      "url": "https://www.sportshd.online/",
+      "language": "en-US",
+      "apiSupport": "Search"
+    },
+    {
       "name": "Stellarwinds",
       "description": "Stellarwinds is a Private Torrent Tracker for MOVIES / TV / GENERAL",
       "type": "General",
@@ -2415,14 +2423,6 @@
       "url": "https://thekitchen.click/",
       "language": "en-US",
       "apiSupport": "Search, tv"
-    },
-    {
-      "name": "The New Heaven",
-      "description": "The New Heaven (TNH) is a GERMAN Private Torrent Tracker for MOVIES / TV / GENERAL",
-      "type": "General",
-      "url": "https://tnhv2.com/",
-      "language": "de-DE",
-      "apiSupport": "Search, tv, movie, music, book"
     },
     {
       "name": "The Occult",
