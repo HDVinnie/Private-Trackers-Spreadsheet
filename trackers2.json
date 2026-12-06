@@ -98,7 +98,7 @@
     {
       "name": "Amigos Share Club",
       "description": "Amigos Share Club (ASC) is a BRAZILIAN Private Torrent Tracker for MOVIES / TV / GENERAL",
-      "type": "XXX, Movies, General, Books, PC, TV, Audio, Console"
+      "type": "Movies, General, Books, PC, TV, Audio, Console, XXX"
     },
     {
       "name": "AnimeTorrents.ro",
@@ -1111,11 +1111,6 @@
       "type": "TV, PC, Movies, General, XXX, Audio, Books"
     },
     {
-      "name": "Periodical",
-      "description": "Periodical (PER) is a Private Torrent Tracker for MAGAZINES",
-      "type": "Books"
-    },
-    {
       "name": "PhoenixPT (凤凰PT)",
       "description": "PhoenixPT (凤凰PT) is a CHINESE Private Torrent Tracker for MOVIES / TV / GENERAL",
       "type": "Movies, TV, Books, PC, Audio, XXX"
@@ -1206,9 +1201,14 @@
       "type": "General, TV, Audio, Movies"
     },
     {
+      "name": "PTSBAO (API)",
+      "description": "PTSBAO (烧包) is a CHINESE Private Torrent Tracker for HD MOVIES / TV",
+      "type": "General, Movies, TV, Audio"
+    },
+    {
       "name": "PTSBAO (烧包)",
       "description": "PTSBAO (烧包) is a CHINESE Private Torrent Tracker for HD MOVIES / TV",
-      "type": "Movies, TV, Audio, General"
+      "type": "General, Movies, TV, Audio"
     },
     {
       "name": "PTSKIT",
@@ -1451,6 +1451,11 @@
       "type": "Movies, TV, Audio, Console, PC"
     },
     {
+      "name": "SportsHD (API)",
+      "description": " SportsHD is a Private Torrent Tracker for SPORTS",
+      "type": "TV"
+    },
+    {
       "name": "Stellarwinds",
       "description": "Stellarwinds is a Private Torrent Tracker for MOVIES / TV / GENERAL",
       "type": "Console, Movies, Audio, PC, TV, XXX, Books, General"
@@ -1504,11 +1509,6 @@
       "name": "The Kitchen",
       "description": "TheKitchen (TK) is a Private Torrent Tracker for COOKING / CUISINES / RECIPES",
       "type": "General, TV"
-    },
-    {
-      "name": "The New Heaven",
-      "description": "The New Heaven (TNH) is a GERMAN Private Torrent Tracker for MOVIES / TV / GENERAL",
-      "type": "PC, TV, Books, Console, Movies, Audio, General, XXX"
     },
     {
       "name": "The Occult",
