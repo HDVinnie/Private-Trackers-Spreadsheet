@@ -101,6 +101,11 @@
       "type": "Movies, General, Books, PC, TV, Audio, Console, XXX"
     },
     {
+      "name": "Angel-of-Liberty",
+      "description": "Angel-of-Liberty is a GERMAN Private Torrent Tracker for MOVIES / TV / GENERAL",
+      "type": "General, TV, Books, Movies, Audio, PC, Console, XXX"
+    },
+    {
       "name": "AnimeTorrents.ro",
       "description": "AnimeTorrents.ro (Anime Torrents Romania) is a ROMANIAN Private Torrent Tracker for ANIME / MANGA",
       "type": "TV, Movies, Books"
@@ -234,6 +239,11 @@
       "name": "BJ-Share",
       "description": "BJ-Share is a BRAZILIAN Private Torrent Tracker for MOVIES / TV / GENERAL",
       "type": "Movies, TV, PC, Books, General, Audio, XXX"
+    },
+    {
+      "name": "BlueBird",
+      "description": "BlueBird is a RUSSIAN Private Torrent Tracker for HD MOVIES",
+      "type": "Movies, TV, Audio, XXX, General"
     },
     {
       "name": "BlueTorrents",
@@ -924,11 +934,6 @@
       "name": "MDAN",
       "description": "Mansão dos Animes (MDAN) is a BRAZILIAN Private Torrent Tracker for ANIME",
       "type": "TV, Movies, Books, Audio"
-    },
-    {
-      "name": "Memphis",
-      "description": "Memphis is a FRENCH Private Torrent Tracker for MOVIES / TV / GENERAL",
-      "type": "Movies, TV, PC, Books, Audio"
     },
     {
       "name": "MeseVilág",
