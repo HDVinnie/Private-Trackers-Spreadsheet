@@ -161,6 +161,14 @@
       "apiSupport": "Search, tv, movie"
     },
     {
+      "name": "Angel-of-Liberty",
+      "description": "Angel-of-Liberty is a GERMAN Private Torrent Tracker for MOVIES / TV / GENERAL",
+      "type": "General",
+      "url": "https://angel-of-liberty.com/",
+      "language": "de-DE",
+      "apiSupport": "Search, tv, movie, music, book"
+    },
+    {
       "name": "AnimeTorrents.ro",
       "description": "AnimeTorrents.ro (Anime Torrents Romania) is a ROMANIAN Private Torrent Tracker for ANIME / MANGA",
       "type": "General",
@@ -292,7 +300,7 @@
       "name": "Beload",
       "description": "Beload is a HUNGARIAN Private Torrent Tracker for MOVIES / TV / GENERAL",
       "type": "General",
-      "url": "https://beload.org/",
+      "url": "https://beload.pro/",
       "language": "hu-HU",
       "apiSupport": "Search, tv, movie, music, book"
     },
@@ -383,6 +391,14 @@
       "url": "https://bj-share.info/",
       "language": "pt-BR",
       "apiSupport": "Search, tv, movie, book"
+    },
+    {
+      "name": "BlueBird",
+      "description": "BlueBird is a RUSSIAN Private Torrent Tracker for HD MOVIES",
+      "type": "General",
+      "url": "https://bluebird-hd.org/",
+      "language": "ru-RU",
+      "apiSupport": "Search, tv, movie, music"
     },
     {
       "name": "BlueTorrents",
@@ -1486,14 +1502,6 @@
       "type": "General",
       "url": "https://bt.mdan.org/",
       "language": "pt-BR",
-      "apiSupport": "Search, tv, movie, music, book"
-    },
-    {
-      "name": "Memphis",
-      "description": "Memphis is a FRENCH Private Torrent Tracker for MOVIES / TV / GENERAL",
-      "type": "General",
-      "url": "https://memphis.fit/",
-      "language": "fr-FR",
       "apiSupport": "Search, tv, movie, music, book"
     },
     {
