@@ -106,6 +106,11 @@
       "type": "General, TV, Books, Movies, Audio, PC, Console, XXX"
     },
     {
+      "name": "AnimeCove (API)",
+      "description": "AnimeCove (AC) is a Private Torrent Tracker for ANIME",
+      "type": "Movies, TV"
+    },
+    {
       "name": "AnimeTorrents.ro",
       "description": "AnimeTorrents.ro (Anime Torrents Romania) is a ROMANIAN Private Torrent Tracker for ANIME / MANGA",
       "type": "TV, Movies, Books"
@@ -419,11 +424,6 @@
       "name": "DaXiangJiao (大香蕉) (API)",
       "description": "DaXiangJiao (大香蕉) is a CHINESE Private Torrent Tracker for MOVIES / TV / GENERAL",
       "type": "Movies, TV, Audio, General"
-    },
-    {
-      "name": "Deep-Water (API)",
-      "description": "Deep-Water is a GERMAN Private Torrent Tracker for MOVIES / TV / GENERAL",
-      "type": "Movies, TV, XXX, PC, Console"
     },
     {
       "name": "Depth Studio",
@@ -858,7 +858,7 @@
     {
       "name": "LeSaloon",
       "description": "Le Saloon is a FRENCH Private Torrent Tracker for MOVIES / TV / GENERAL",
-      "type": "Movies, TV, Audio, PC, Console, Books, General"
+      "type": "Movies, TV, Audio, PC, Books, General"
     },
     {
       "name": "LetSeed",
@@ -1381,6 +1381,11 @@
       "type": "Console, Movies, Audio, PC, TV, XXX, Books, General"
     },
     {
+      "name": "Secret Cinema",
+      "description": "Secret Cinema is a Private ratioless site for rare MOVIES.",
+      "type": "Movies, Audio, Books"
+    },
+    {
       "name": "SeedCore (API)",
       "description": "SeedCore (SC) is a ROMANIAN Private Torrent Tracker for MOVIES / TV / GENERAL",
       "type": "Movies, TV, Audio, PC, XXX, General"
@@ -1799,6 +1804,11 @@
       "name": "XWtorrents2FA",
       "description": "XtremeWrestlingTorrents (XWT) is a Private Torrent Tracker for PROFESSIONAL WRESTLING / MMA. This indexer uses cookie login for 2FA.",
       "type": "TV, Movies, Books"
+    },
+    {
+      "name": "YemaPT",
+      "description": "YemaPT is a CHINESE Private Torrent Tracker for GENERAL",
+      "type": ""
     },
     {
       "name": "YggReborn (API)",
